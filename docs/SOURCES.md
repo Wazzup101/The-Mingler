@@ -24,3 +24,9 @@ Use the [official Toontown Rewritten release notes archive](https://www.toontown
 The wiki's contributors publish its text under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). The Mingler selects, organizes, and rephrases references for use in Discord. When sharing adaptations of licensed wiki text, retain the contributor attribution, indicate what changed, and use the same license for the adapted material. Wiki images and other media can have separate rights. [Wiki copyright and media terms](https://toontownrewritten.wiki/Toontown_Rewritten%3ACopyrights)
 
 The Mingler is an unofficial community project. Source credit does not imply affiliation or endorsement.
+
+## Fishing reference data
+
+The Mingler credits the [Toontown Rewritten Wiki contributors](https://toontownrewritten.wiki/Fish) and the [Fandom Fishing guide](https://toontownrewritten.fandom.com/wiki/Fishing) for species, rarity, minimum rods, and locations. Species rarity is a rating, and the guides display no per-pond catch percentages. The Mingler also uses the SigGen Fish Advisor for rod-specific pond recommendations.
+
+The Mingler’s catalog lists Devil Ray at any pond with a Twig Rod per an owner-supplied update. The wiki’s fish table lists Daisy Gardens and Donald’s Dreamland.
